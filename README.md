@@ -1,99 +1,188 @@
-﻿# BREW TIME
+﻿# BREW TIME ☕
+
 ### Your Coffee Companion
 
-BREW TIME adalah platform web eksplorasi kopi yang dikembangkan sebagai proyek Matematika Diskrit.
+**BREW TIME** adalah platform web eksplorasi kopi yang dikembangkan sebagai proyek penerapan konsep **Matematika Diskrit**. Platform ini membantu pengguna mengenal kopi, mempelajari metode penyeduhan, menjelajahi asal kopi, serta menemukan kedai kopi di sekitar lokasi pengguna.
 
-## Teknologi
-- Next.js, React, TypeScript, Tailwind CSS
-- Python dan FastAPI
+## 📌 Tentang Proyek
+
+BREW TIME menggabungkan teknologi web modern dengan penerapan konsep Matematika Diskrit dalam sebuah platform eksplorasi kopi yang interaktif.
+
+## ✨ Fitur Utama
+
+| Fitur | Deskripsi |
+|---|---|
+| Coffee Explorer | Menjelajahi berbagai jenis kopi dan karakteristik rasanya. |
+| Brewing Guide | Mempelajari metode penyeduhan kopi beserta panduan dan kalkulator rasio. |
+| Coffee Origins | Mengenal daerah asal dan karakteristik kopi dari berbagai negara. |
+| Coffee History | Mempelajari perjalanan sejarah kopi dari masa ke masa. |
+| Coffee Map | Menemukan kedai kopi berdasarkan lokasi pengguna. |
+| Authentication | Registrasi dan login pengguna. |
+| Favorites | Menyimpan kedai kopi favorit. |
+| Ratings | Memberikan penilaian terhadap kedai kopi. |
+| Shortest Path | Menentukan jalur terpendek menggunakan algoritma Dijkstra. |
+
+## 🛠️ Teknologi yang Digunakan
+
+**Frontend**
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Leaflet
+
+**Backend**
+- Python
+- FastAPI
+
+**Database dan Layanan Eksternal**
 - Supabase
-- Leaflet dan OpenStreetMap
-- Geoapify dan OSRM
+- Geoapify
+- OpenStreetMap
+- OSRM
 
-## Fitur
-- Coffee Explorer
-- Brewing Guide
-- Coffee Origins
-- Coffee History
-- Coffee Map
-- User Authentication
-- Favorites dan Ratings
-- Algoritma Dijkstra
-- Implementasi konsep Matematika Diskrit
+## 📚 Penerapan Matematika Diskrit
 
-## Persyaratan
-- Python 3.11 atau lebih baru
-- Node.js 22 LTS atau lebih baru
-- npm
-- Akun Supabase
-- Geoapify API key untuk pencarian kedai kopi berbasis GPS
+Proyek ini menerapkan beberapa konsep Matematika Diskrit, antara lain:
 
-## Instalasi Backend
+| Konsep | Implementasi |
+|---|---|
+| Himpunan | Mengelompokkan dan mengelola data kopi serta kedai kopi. |
+| Relasi | Menghubungkan pengguna dengan kedai kopi favorit dan penilaian. |
+| Logika Proposisional | Menerapkan operasi AND, OR, NOT, dan XOR. |
+| Teori Graf | Merepresentasikan hubungan antar lokasi sebagai graf. |
+| Algoritma Dijkstra | Menentukan jalur terpendek berdasarkan bobot jarak. |
 
-Jalankan dari folder utama proyek:
+## 📁 Struktur Proyek
+
+```text
+BREW-TIME/
+├── backend/
+│   ├── main.py
+│   └── tests/
+├── frontend/
+│   ├── app/
+│   ├── components/
+│   ├── public/
+│   └── package.json
+├── docs/
+├── tests/
+├── .env.example
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Persyaratan Sistem
+
+Pastikan perangkat telah memiliki:
+
+- Python 3.11 atau lebih baru.
+- Node.js 22 LTS atau lebih baru.
+- npm.
+- Git.
+- Akun Supabase.
+- API Key Geoapify untuk fitur pencarian kedai kopi.
+
+## 🚀 Instalasi dan Menjalankan Proyek
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/USERNAME/BREW-TIME.git
+cd BREW-TIME
+```
+
+### 2. Menjalankan Backend
+
+Buat dan aktifkan virtual environment:
 
 ```powershell
-py -3 -m venv .venv
+python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-pip install -r backend\requirements.txt
 ```
 
-Salin `.env.example` menjadi `.env`, kemudian isi kredensial milik sendiri:
-
-```env
-SUPABASE_URL=your_supabase_url
-SUPABASE_KEY=your_supabase_key
-GEOAPIFY_API_KEY=your_geoapify_key
-```
-
-## Instalasi Frontend
-
-Buka terminal kedua:
+Instal dependensi:
 
 ```powershell
-cd frontend
-npm ci
+pip install -r backend/requirements.txt
 ```
 
-Salin `frontend\.env.example` menjadi `frontend\.env.local`, lalu isi konfigurasi:
-
-```env
-NEXT_PUBLIC_API_URL=http://127.0.0.1:8000
-NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
-NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
-```
-
-## Menjalankan Aplikasi
-
-Terminal pertama, dari folder utama:
+Salin konfigurasi lingkungan:
 
 ```powershell
-.\.venv\Scripts\Activate.ps1
+Copy-Item .env.example .env
+```
+
+Sesuaikan konfigurasi `.env` dengan kredensial layanan yang digunakan.
+
+Jalankan backend:
+
+```powershell
 python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
 
-Terminal kedua, dari folder `frontend`:
+Backend dapat diakses melalui:
+
+`http://127.0.0.1:8000`
+
+Dokumentasi API:
+
+`http://127.0.0.1:8000/docs`
+
+### 3. Menjalankan Frontend
+
+Buka terminal baru, kemudian masuk ke direktori frontend:
 
 ```powershell
-npm run dev -- --hostname 127.0.0.1
+cd frontend
 ```
 
-Buka aplikasi:
+Instal dependensi:
 
-- Website: http://127.0.0.1:3000
-- Backend API Documentation: http://127.0.0.1:8000/docs
+```powershell
+npm.cmd ci
+```
 
-## Konfigurasi Layanan Eksternal
+Salin konfigurasi lingkungan:
 
-Aplikasi membutuhkan konfigurasi Supabase milik pengguna yang menjalankannya.
+```powershell
+Copy-Item .env.example .env.local
+```
 
-Pastikan tabel, kebijakan Row Level Security (RLS), dan fungsi RPC yang digunakan aplikasi sudah dibuat di proyek Supabase.
+Sesuaikan konfigurasi Supabase dan URL backend pada `.env.local`.
 
-Pencarian kedai kopi berbasis Geoapify membutuhkan API key yang valid.
+Jalankan frontend:
 
-Jangan membagikan file `.env` atau `.env.local` yang berisi kredensial asli.
+```powershell
+npm.cmd run dev
+```
 
-## Catatan
+Website dapat diakses melalui:
 
-Folder `node_modules`, `.next`, dan virtual environment Python tidak disertakan dalam paket pengumpulan. Semua dependensi dapat dipasang kembali mengikuti petunjuk instalasi di atas.
+`http://localhost:3000`
+
+## 🔐 Konfigurasi Layanan Eksternal
+
+BREW TIME menggunakan beberapa layanan eksternal:
+
+- **Supabase:** autentikasi, database, dan pengelolaan data pengguna.
+- **Geoapify:** pencarian informasi kedai kopi berdasarkan lokasi.
+- **OpenStreetMap:** penyedia data peta.
+- **OSRM:** layanan perhitungan rute perjalanan.
+
+Pastikan seluruh konfigurasi API dan database telah diatur sebelum menjalankan aplikasi.
+
+## 🔒 Keamanan
+
+- Jangan mengunggah file `.env` atau `.env.local` ke repository publik.
+- Jangan menyimpan API Key, password, atau token akses secara langsung di dalam source code.
+- Gunakan file `.env.example` sebagai contoh konfigurasi.
+- Gunakan kredensial masing-masing ketika menjalankan aplikasi.
+
+## 🎓 Tujuan Pengembangan
+
+BREW TIME dikembangkan untuk mengintegrasikan penerapan Matematika Diskrit dengan pengembangan aplikasi web. Melalui proyek ini, konsep-konsep seperti himpunan, relasi, logika proposisional, teori graf, dan algoritma Dijkstra diterapkan dalam sebuah platform yang memiliki kegunaan nyata.
+
+---
+
+**BREW TIME — Your Coffee Companion ☕**
