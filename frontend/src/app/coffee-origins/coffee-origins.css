@@ -1,0 +1,424 @@
+﻿.origins-page {
+  min-height: 100vh;
+  background: #f8f5ef;
+  color: #302219;
+}
+
+.origins-header {
+  height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(56,37,28,.12);
+}
+
+.origins-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 700 20px Georgia, serif;
+  letter-spacing: -1px;
+}
+
+.origins-brand > span:last-child > span,
+.origins-footer > a > span {
+  color: #b87945;
+  font-weight: 400;
+}
+
+.origins-brand-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #b87945;
+  border-radius: 50%;
+}
+
+.origins-back {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  color: #776557;
+}
+
+.origins-hero {
+  min-height: 570px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 75px 10%;
+  overflow: hidden;
+  color: #fffdf8;
+  background: #38251c;
+}
+
+.origins-hero-image {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(34,22,15,.96), rgba(34,22,15,.72) 48%, rgba(34,22,15,.15)),
+    url("https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1800&q=90") center/cover;
+}
+
+.origins-hero-content {
+  max-width: 650px;
+  position: relative;
+  z-index: 1;
+}
+
+.origins-eyebrow {
+  color: #b87945;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.origins-hero h1 {
+  margin: 27px 0 20px;
+  font: 400 clamp(54px, 8vw, 94px)/1.02 Georgia, serif;
+  letter-spacing: -4px;
+}
+
+.origins-hero h1 em {
+  color: #d5a477;
+  font-weight: 400;
+}
+
+.origins-hero-content > p {
+  max-width: 410px;
+  color: rgba(255,255,255,.75);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.origins-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #b87945;
+  font-size: 12px;
+}
+
+.origins-hero-index {
+  position: absolute;
+  right: 7%;
+  bottom: 30px;
+  color: rgba(255,255,255,.65);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.origins-intro {
+  max-width: 1100px;
+  margin: auto;
+  padding: 100px 7% 65px;
+}
+
+.origins-intro h2 {
+  margin: 20px 0;
+  font: 400 clamp(42px, 6vw, 66px)/1.08 Georgia, serif;
+  letter-spacing: -2px;
+}
+
+.origins-intro h2 em {
+  color: #b87945;
+}
+
+.origins-intro > p {
+  max-width: 480px;
+  color: #897b6d;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.origins-explorer {
+  max-width: 1450px;
+  margin: auto;
+  padding: 35px 7% 110px;
+}
+
+.origins-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #ddd3c7;
+}
+
+.origins-section-heading h2 {
+  margin: 12px 0 0;
+  font: 400 38px Georgia, serif;
+}
+
+.origins-country-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #897b6d;
+  font-size: 10px;
+  letter-spacing: 1.4px;
+}
+
+.origins-country-tabs {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 24px 0;
+}
+
+.origins-country-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  padding: 13px 17px;
+  border: 1px solid #ded5c9;
+  border-radius: 2px;
+  background: transparent;
+  color: #705c4d;
+  font-size: 12px;
+  transition: .25s ease;
+}
+
+.origins-country-tabs button span {
+  color: #b87945;
+  font-size: 9px;
+}
+
+.origins-country-tabs button:hover,
+.origins-country-tabs button.active {
+  background: #38251c;
+  border-color: #38251c;
+  color: #fffdf8;
+}
+
+.origins-map-layout {
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.origins-map-frame {
+  min-width: 0;
+  min-height: 520px;
+  position: relative;
+  overflow: hidden;
+  background: #e9e3d9;
+}
+
+.origins-map {
+  width: 100%;
+  height: 520px;
+  background: #e9e3d9;
+  z-index: 1;
+}
+
+.origins-map-caption {
+  position: absolute;
+  z-index: 500;
+  bottom: 15px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: rgba(255,253,248,.94);
+  color: #705c4d;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.origins-detail {
+  background: #fffdf8;
+  border: 1px solid #e8dfd3;
+}
+
+.origins-detail-image {
+  height: 190px;
+  position: relative;
+  background-position: center;
+  background-size: cover;
+}
+
+.origins-detail-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(35,22,15,.5), transparent 70%);
+}
+
+.origins-detail-image > span {
+  position: absolute;
+  z-index: 1;
+  bottom: 17px;
+  left: 22px;
+  color: white;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.origins-detail-content {
+  padding: 25px;
+}
+
+.origins-detail-content h3 {
+  margin: 12px 0 5px;
+  font: 400 38px Georgia, serif;
+}
+
+.origins-region {
+  margin: 0;
+  color: #b87945;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.origins-description {
+  margin: 18px 0;
+  color: #897b6d;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.origins-detail-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  padding: 17px 0;
+  border-top: 1px solid #e9e1d7;
+  border-bottom: 1px solid #e9e1d7;
+}
+
+.origins-detail-facts div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.origins-detail-facts span,
+.origins-tags-section > span {
+  color: #a08e7d;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.origins-detail-facts strong {
+  color: #493428;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.origins-tags-section {
+  margin-top: 18px;
+}
+
+.origins-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+.origins-tags span {
+  padding: 7px 10px;
+  background: #f2ece3;
+  color: #705746;
+  font-size: 10px;
+}
+
+.origins-footer {
+  min-height: 110px;
+  padding: 25px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #38251c;
+  color: #fffdf8;
+}
+
+.origins-footer > a {
+  font: 700 19px Georgia, serif;
+}
+
+.origins-footer p {
+  color: rgba(255,255,255,.6);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.origins-loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  color: #897b6d;
+  background: #f8f5ef;
+  font: 20px Georgia, serif;
+}
+
+@media (max-width: 850px) {
+  .origins-map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .origins-map-frame,
+  .origins-map {
+    min-height: 420px;
+    height: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .origins-header {
+    height: 65px;
+    padding-inline: 5%;
+  }
+
+  .origins-hero {
+    min-height: 510px;
+    padding: 65px 7%;
+  }
+
+  .origins-hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .origins-intro {
+    padding: 75px 7% 45px;
+  }
+
+  .origins-explorer {
+    padding: 25px 5% 75px;
+  }
+
+  .origins-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .origins-country-count {
+    font-size: 8px;
+  }
+
+  .origins-detail-content {
+    padding: 20px;
+  }
+
+  .origins-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .origins-country-tabs button {
+    transition: none;
+  }
+}

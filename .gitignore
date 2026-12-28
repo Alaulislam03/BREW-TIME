@@ -1,0 +1,43 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Dependencies
+node_modules/
+.venv/
+
+# Build and cache
+.next/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+coverage/
+playwright-report/
+test-results/
+
+# Logs
+logs/
+*.log
+
+# Certificates and private keys
+*.pem
+*.key
+
+# Backup and temporary files
+*.backup*
+*.bak
+*.tmp
+tsconfig.tsbuildinfo
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Playwright testing secrets
+frontend/.env.test
