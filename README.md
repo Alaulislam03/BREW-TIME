@@ -8,6 +8,12 @@
 
 BREW TIME menggabungkan teknologi web modern dengan penerapan konsep Matematika Diskrit dalam sebuah platform eksplorasi kopi yang interaktif.
 
+## 📸 Tampilan Aplikasi
+
+### Halaman Utama
+
+![Halaman Utama BREW TIME](docs/screenshots/homepage.png)
+
 ## ✨ Fitur Utama
 
 | Fitur | Deskripsi |
